@@ -40,7 +40,5 @@ Everything should pass.
 ```
 $ ./db2_install
 ```
-And follow the instructions. Select the SERVER option to install the server.
-
-
+Follow the instructions. Select the SERVER option to install the server.
 
