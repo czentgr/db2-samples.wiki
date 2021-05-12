@@ -38,7 +38,11 @@ Everything should pass.
 
 6. Non-root install. For testing and playing with Db2 I prefer the non-root install. The installation and instance directory are one and the same. If you don't plan on any productive use this is recommended in my view as it's simple to use.
 ```
-$ ./db2_install
+$ ./db2_install -p SERVER
 ```
-Follow the instructions. Select the SERVER option to install the server.
+Follow the instructions. This installs the instance into $HOME/sqllib.
 
+7. To deinstall Db2 go to the unpacked files where the db2_deinstall program is along with the db2_install program.
+```
+$./db2_deinstall -a -b $HOME/sqllib
+```
