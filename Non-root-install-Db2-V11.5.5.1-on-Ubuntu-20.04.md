@@ -9,8 +9,8 @@ The base is a clean Ubuntu 20.04 installation.
 
 1. Enable 32 bit repository and refresh the package cache
 ```
-$ sudo dpkg --add-architecture i386
-$ sudo apt-get update
+sudo dpkg --add-architecture i386
+sudo apt-get update
 ```
 
 2. Install 32 bit libstdc++6, libpam, ksh and libaio1. Note: the profile can be set in bash and any db2 command works fine from bash. ksh is not required to run the commands.
