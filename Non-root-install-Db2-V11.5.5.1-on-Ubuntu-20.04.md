@@ -9,7 +9,7 @@ The base is a clean Ubuntu 20.04 installation.
 
 1. Enable 32 bit repository and refresh the package cache
 ```
-sudo dpkg --add-architecture i386
+sudo dpkg --add-architecture i386;
 sudo apt-get update
 ```
 
